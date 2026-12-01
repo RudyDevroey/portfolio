@@ -96,7 +96,7 @@
     $("#header-name").textContent = profile.name;
     $("#header-role").textContent = profile.shortRole;
     $("#hero-school").textContent = profile.school;
-    $("#hero-role").textContent = profile.role;
+    $("#hero-role").textContent = profile.heroEyebrow || profile.role;
     $("#hero-headline").textContent = profile.headline;
     $("#hero-subheadline").textContent = profile.subheadline;
     $("#hero-caption").textContent = profile.heroCaption;

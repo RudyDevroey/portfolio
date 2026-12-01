@@ -11,6 +11,7 @@ const PORTFOLIO_DATA = {
     name: "Rudy Devroey",
     initials: "RD",
     role: "Student Bouwkundig Tekenen · HOGENT",
+    heroEyebrow: "Portfolio · Student Bouwkundig Tekenen · HOGENT",
     shortRole: "Revit · AutoCAD · Tekla · Civil 3D",
     school: "HOGENT — Campus Schoonmeersen, Gent",
     location: "Hoeilaart · Regio Brussel & Vlaams-Brabant",
