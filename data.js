@@ -28,9 +28,9 @@ const PORTFOLIO_DATA = {
     heroTag: "Revit · 3D Render",
     aboutTitle: "Nauwkeurig tekenen volgens norm, van 3D-model tot uitvoeringsdetail",
     aboutParagraphs: [
-      "Tijdens mijn opleiding Bouwkundig Tekenen aan HOGENT werk ik aan concrete ontwerpdossiers die nauw aansluiten op de bouwpraktijk. Elk plan wordt opgebouwd met aandacht voor leesbaarheid, correcte maatvoering, materiaalarceringen en actuele regelgeving.",
-      "Mijn focus ligt op zowel digitaal 3D-modelleren en documenteren in Autodesk Revit (inclusief meetstaten, snedes, gevels en 3D-renders) als het nauwkeurig uitwerken van 2D-vergunningsdossiers in AutoCAD volgens het Vlaams Normenboek en technische bouwknopen op schaal 1/10. Daarnaast werk ik ook met SketchUp, Civil 3D en Tekla.",
-      "Ik kijk ernaar uit om mijn teken- en BIM-vaardigheden verder te verdiepen in een stage of eerste werkervaring bij een architecten-, studiebureau of bouwbedrijf."
+      "Tijdens mijn opleiding Graduaat Bouwkundig Tekenaar BIM aan HOGENT (2025–2027) werk ik aan concrete ontwerpdossiers die nauw aansluiten op de bouwpraktijk. Elk plan wordt opgebouwd met aandacht voor leesbaarheid, correcte maatvoering, materiaalarceringen en actuele regelgeving.",
+      "Mijn focus ligt op zowel digitaal 3D-modelleren en documenteren in Autodesk Revit (inclusief meetstaten, snedes, gevels en 3D-renders) als het nauwkeurig uitwerken van 2D-vergunningsdossiers in AutoCAD volgens het Vlaams Normenboek en technische bouwknopen op schaal 1/10. Daarnaast bouw ik ervaring op met Tekla Structures, Civil 3D, SketchUp, Autodesk Forma en MS Project.",
+      "Met een jarenlange voorgaande loopbaan waarin verantwoordelijkheidszin, stiptheid en praktisch probleemoplossend werken centraal stonden, combineer ik technische leergierigheid met werkmaturiteit. Ik kijk ernaar uit om mijn teken- en BIM-vaardigheden verder in te zetten tijdens een stage of eerste juniorfunctie in regio Brussel of Vlaams-Brabant."
     ],
     languages: [
       { name: "Nederlands", level: "Moedertaal" },
@@ -422,7 +422,7 @@ const PORTFOLIO_DATA = {
   techStack: [
     {
       group: "Software & Modellering",
-      items: ["AutoCAD", "Autodesk Revit", "SketchUp", "Civil 3D", "Tekla Structures", "3D Rendering & Meetstaten"]
+      items: ["AutoCAD", "Autodesk Revit", "Tekla Structures", "Civil 3D", "SketchUp", "Autodesk Forma", "MS Project", "3D Rendering & Meetstaten"]
     },
     {
       group: "Type Tekeningen",
@@ -436,8 +436,8 @@ const PORTFOLIO_DATA = {
 
   education: [
     {
-      period: "Heden",
-      title: "Bouwkundig Tekenen",
+      period: "2025 — 2027 (verwacht)",
+      title: "Graduaat Bouwkundig Tekenaar BIM",
       institution: "HOGENT — Campus Schoonmeersen, Gent",
       summary:
         "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering, bouwtechniek en regelgeving.",
