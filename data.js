@@ -36,7 +36,8 @@ const PORTFOLIO_DATA = {
       { name: "Nederlands", level: "Moedertaal" },
       { name: "Engels", level: "Technisch & zakelijk" },
       { name: "Frans", level: "Technisch & zakelijk" }
-    ]
+    ],
+    interests: ["IoT", "Home Assistant", "Hardlopen"]
   },
 
   metrics: [

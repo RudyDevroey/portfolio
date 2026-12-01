@@ -564,12 +564,17 @@
       .join("");
 
     const languagesStr = profile.languages.map((l) => `${l.name} (${l.level})`).join(" · ");
+    const interestsRow =
+      profile.interests && profile.interests.length
+        ? `<div class="spec-row"><dt>Interesses</dt><dd>${escapeHtml(profile.interests.join(" · "))}</dd></div>`
+        : "";
     $("#about-specs").innerHTML = `
       <div class="spec-row"><dt>Naam</dt><dd>${escapeHtml(profile.name)}</dd></div>
       <div class="spec-row"><dt>Opleiding</dt><dd>${escapeHtml(profile.school)}</dd></div>
       <div class="spec-row"><dt>Regio</dt><dd>${escapeHtml(profile.location)}</dd></div>
       <div class="spec-row"><dt>Kernfocus</dt><dd>${escapeHtml(profile.shortRole)}</dd></div>
       <div class="spec-row"><dt>Talen</dt><dd>${escapeHtml(languagesStr)}</dd></div>
+      ${interestsRow}
     `;
 
     $("#contact-lead").textContent = contact.availabilityNote;
