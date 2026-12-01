@@ -34,7 +34,7 @@ const PORTFOLIO_DATA = {
     ],
     languages: [
       { name: "Nederlands", level: "Moedertaal" },
-      { name: "Engels", level: "Technisch & zakelijk" }
+      { name: "Engels", level: "Technisch & zakelijk" },
       { name: "Frans", level: "Technisch & zakelijk" }
     ]
   },
@@ -385,7 +385,7 @@ const PORTFOLIO_DATA = {
       code: "01",
       title: "BIM-Modellering & 3D-Visualisatie",
       description:
-        "Opbouwen van gestructureerde 3D-modellen in Autodesk Revit waaruit zowel technische plannensets, hoeveelhedenstaten als overtuigende renders voortkomen.",
+        "Opbouwen van gestructureerde 3D-modellen in Autodesk Revit waaruit zowel technische plannensets, meetstaten als overtuigende renders voortkomen.",
       points: [
         "3D-constructiemodellen (betonkolommen, balken, vloeren & hellingen)",
         "Geautomatiseerde meetstaten en materiaallijsten (Schedules)",
