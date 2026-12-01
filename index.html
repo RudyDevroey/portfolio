@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudy Devroey — Portfolio Bouwkundig Tekenen &amp; BIM</title>
+  <meta
+    name="description"
+    content="Studentenportfolio van Rudy Devroey (HOGENT Bouwkundig Tekenen): BIM-betonconstructies in Revit, architectuurplannen volgens Vlaams Normenboek, detailtekenen 1/10 en brandweerplannen."
+  />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230F4C81'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='%23FFFFFF'%3ERD%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Ga direct naar hoofdinhoud</a>
+
+  <!-- Navigatie -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Terug naar boven">
+        <span class="brand-mark" id="brand-initials" aria-hidden="true">RD</span>
+        <span class="brand-text">
+          <span class="brand-name" id="header-name">Rudy Devroey</span>
+          <span class="brand-role" id="header-role">Bouwkundig Tekenen · BIM · Revit</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="#dossiers" class="nav-link">Dossiers &amp; Plannen</a>
+        <a href="#vaardigheden" class="nav-link">Vaardigheden</a>
+        <a href="#opleiding" class="nav-link">Opleiding</a>
+        <a href="#over-mij" class="nav-link">Over mij</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="print-btn" title="Print of sla op als PDF">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 9V2h12v7" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span>Print / PDF</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Contact</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigatiemenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#dossiers" class="mobile-nav-link">Dossiers &amp; Plannen</a>
+        <a href="#vaardigheden" class="mobile-nav-link">Vaardigheden</a>
+        <a href="#opleiding" class="mobile-nav-link">Opleiding</a>
+        <a href="#over-mij" class="mobile-nav-link">Over mij</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <button type="button" class="btn btn-secondary btn-full" id="mobile-print-btn">
+          Print / Opslaan als PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Sectie -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <div class="hero-meta-row">
+              <span class="status-pill" id="hero-status">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="hero-status-text">Beschikbaar voor stage &amp; kennismaking</span>
+              </span>
+              <span class="mono-meta" id="hero-school">HOGENT — Campus Schoonmeersen</span>
+            </div>
+
+            <p class="hero-eyebrow" id="hero-role">Student Bouwkundig Tekenen · HOGENT</p>
+            <h1 class="hero-title" id="hero-headline">
+              Bouwkundig tekenwerk, BIM-modellen &amp; technische plannen.
+            </h1>
+            <p class="hero-subtitle" id="hero-subheadline"></p>
+
+            <div class="hero-actions">
+              <a href="#dossiers" class="btn btn-primary">
+                <span>Bekijk mijn plannen</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Contact opnemen</a>
+            </div>
+          </div>
+
+          <figure class="hero-visual">
+            <button type="button" class="technical-frame hero-frame-btn" id="hero-open-parkeergarage" aria-label="Bekijk dossier BIM Betonconstructies Parkeergarage">
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+              <div class="hero-image-wrap">
+                <img
+                  id="hero-image"
+                  src="previews/parkeergarage-render.jpg"
+                  alt="3D-render Parkeergarage"
+                />
+              </div>
+              <figcaption class="technical-caption">
+                <span id="hero-caption">FIG. 01 — BIM BETONCONSTRUCTIES · PARKEERGARAGE HOGENT</span>
+                <span id="hero-tag">Revit · 3D Render</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+
+        <!-- Kerncijfers balk -->
+        <div class="metrics-bar" id="metrics-bar" aria-label="Overzicht portfolio"></div>
+      </div>
+    </section>
+
+    <!-- Dossiers & Plannen Sectie -->
+    <section class="section" id="dossiers">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-index">01 / STUDIEPROJECTEN &amp; TEKENWERK</span>
+            <h2 class="section-title">Uitgewerkte dossiers &amp; plannen</h2>
+            <p class="section-lead">
+              Klik op een dossier om door alle getekende plannen en renders te bladeren, in te
+              zoomen op details of de originele PDF-tekeningen rechtstreeks te openen.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-toolbar">
+          <div class="filter-group" id="project-filters" role="tablist" aria-label="Filter op discipline"></div>
+
+          <div class="view-toggle" role="group" aria-label="Weergave">
+            <button type="button" class="view-btn is-active" data-view="grid" aria-pressed="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" />
+                <rect x="14" y="3" width="7" height="7" />
+                <rect x="3" y="14" width="7" height="7" />
+                <rect x="14" y="14" width="7" height="7" />
+              </svg>
+              <span>Dossiers</span>
+            </button>
+            <button type="button" class="view-btn" data-view="register" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+              </svg>
+              <span>Plannenlijst (19)</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="projects-container" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Vaardigheden & Software Sectie -->
+    <section class="section section-tinted" id="vaardigheden">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-index">02 / VAARDIGHEDEN</span>
+            <h2 class="section-title">Teken- &amp; BIM-competenties</h2>
+            <p class="section-lead">
+              Praktische vaardigheden opgebouwd via ontwerpopdrachten, vaardigheidstesten en
+              complete dossiers conform Belgische/Vlaamse tekennormen.
+            </p>
+          </div>
+        </div>
+
+        <div class="disciplines-grid" id="disciplines-grid"></div>
+
+        <div class="subsection-block">
+          <div class="subsection-head">
+            <h3 class="subsection-title">Software, tekeningtypes &amp; normkennis</h3>
+            <span class="mono-meta">TOOLING &amp; REGELGEVING</span>
+          </div>
+          <div class="stack-grid" id="stack-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opleiding Sectie -->
+    <section class="section" id="opleiding">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-index">03 / OPLEIDING</span>
+            <h2 class="section-title">Studietraject</h2>
+            <p class="section-lead">
+              Gerichte opleiding tot bouwkundig tekenaar met een sterke balans tussen 3D BIM,
+              architectuurtekenen en bouwtechnische detaillering.
+            </p>
+          </div>
+        </div>
+
+        <div class="education-grid" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- Over Mij Sectie -->
+    <section class="section section-tinted" id="over-mij">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-copy">
+            <span class="section-index">04 / PROFIEL</span>
+            <h2 class="section-title" id="about-title"></h2>
+            <div class="about-paragraphs" id="about-paragraphs"></div>
+          </div>
+
+          <aside class="about-spec-sheet" aria-label="Profielblad">
+            <div class="spec-sheet-header">
+              <span>PROFIELBLAD</span>
+              <span id="about-initials">RD</span>
+            </div>
+            <dl class="spec-list" id="about-specs"></dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Sectie -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-copy">
+            <span class="section-index">05 / CONTACT</span>
+            <h2 class="section-title">Kennismaken voor een stage of project?</h2>
+            <p class="section-lead" id="contact-lead"></p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3 class="contact-card-title">Contactgegevens</h3>
+            <p class="contact-response" id="contact-note"></p>
+            <div class="contact-channels" id="contact-channels"></div>
+            <div class="contact-socials" id="contact-socials"></div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="input-name">Naam <span aria-hidden="true">*</span></label>
+                <input type="text" id="input-name" name="name" placeholder="Uw naam" autocomplete="name" required />
+              </div>
+              <div class="form-field">
+                <label for="input-email">E-mailadres <span aria-hidden="true">*</span></label>
+                <input type="email" id="input-email" name="email" placeholder="naam@kantoor.be" autocomplete="email" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="input-company">Bureau / Bedrijf (optioneel)</label>
+                <input type="text" id="input-company" name="company" placeholder="Architecten- of studiebureau" autocomplete="organization" />
+              </div>
+              <div class="form-field">
+                <label for="input-topic">Onderwerp</label>
+                <input
+                  type="text"
+                  id="input-topic"
+                  name="topic"
+                  placeholder="Bijv. Stageplaats of vraag over een plan"
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="input-message">Bericht <span aria-hidden="true">*</span></label>
+              <textarea
+                id="input-message"
+                name="message"
+                rows="4"
+                placeholder="Stel gerust een vraag over mijn tekenwerk of een mogelijke stage..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <p class="form-error" id="form-error" role="alert" hidden></p>
+              <button type="submit" class="btn btn-primary">
+                <span>Bericht voorbereiden</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2 11 13" />
+                  <path d="m22 2-7 20-4-9-9-4 20-7Z" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-success" id="form-success" hidden>
+              <h4>Bericht staat klaar</h4>
+              <p>Open het voorbereide bericht rechtstreeks in uw e-mailprogramma of kopieer de tekst.</p>
+              <div class="form-success-actions">
+                <a href="#" class="btn btn-primary btn-sm" id="mailto-launch-btn">Open in e-mailapp</a>
+                <button type="button" class="btn btn-secondary btn-sm" id="copy-message-btn">Kopieer bericht</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="reset-form-btn">Nieuw bericht</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-name" id="footer-name">Rudy Devroey</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="footer-copy" id="footer-copy"></span>
+      </div>
+      <div class="footer-right">
+        <span class="mono-meta">HOGENT · BOUWKUNDIG TEKENEN</span>
+        <a href="#top" class="back-to-top">Naar boven ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dossier Detail Modal met Interactieve Plannengalerij -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-topbar">
+        <div class="modal-code-group">
+          <span class="mono-badge" id="modal-code">DOS-01</span>
+          <span class="modal-category" id="modal-category">BIM &amp; 3D</span>
+          <span class="modal-year" id="modal-year">2026</span>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Sluit dossier">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-scroll-body" id="modal-scroll-body">
+        <!-- Interactieve Bladenviewer -->
+        <div class="gallery-stage">
+          <div class="gallery-main-wrap" id="gallery-main-wrap">
+            <img id="gallery-active-img" src="" alt="" />
+          </div>
+
+          <div class="gallery-bar">
+            <div class="gallery-caption">
+              <span class="mono-badge" id="gallery-active-code">RENDER</span>
+              <span class="gallery-active-title" id="gallery-active-title"></span>
+            </div>
+            <div class="gallery-bar-actions">
+              <button type="button" class="btn btn-secondary btn-sm" id="gallery-zoom-btn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m21 21-4.35-4.35" />
+                  <path d="M11 8v6M8 11h6" />
+                </svg>
+                <span>Vergroot blad</span>
+              </button>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="gallery-open-file">
+                <span>Open PDF ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-thumbs" id="gallery-thumbs" aria-label="Kies een blad of render"></div>
+        </div>
+
+        <div class="modal-content">
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <dl class="modal-specs" id="modal-specs"></dl>
+
+          <div class="modal-case-grid">
+            <div class="case-block">
+              <h4 class="case-heading">01 · Opdracht</h4>
+              <p id="modal-assignment"></p>
+            </div>
+            <div class="case-block">
+              <h4 class="case-heading">02 · Uitwerking &amp; Techniek</h4>
+              <p id="modal-technical"></p>
+            </div>
+          </div>
+
+          <div class="case-block case-block-accent modal-highlights-block">
+            <h4 class="case-heading">03 · Kernpunten uit het dossier</h4>
+            <ul class="detail-list" id="modal-highlights"></ul>
+          </div>
+
+          <!-- Volledige PDF-plannenlijst van dit dossier -->
+          <div class="modal-docs-section">
+            <div class="modal-docs-header">
+              <h4 class="case-heading">04 · Originele bestanden &amp; PDF-plannen</h4>
+              <span class="mono-meta" id="modal-docs-count"></span>
+            </div>
+            <div class="modal-docs-list" id="modal-docs-list"></div>
+          </div>
+
+          <div class="modal-tags" id="modal-tags"></div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-prev">← Vorig dossier</button>
+        <span class="mono-meta" id="modal-counter">1 / 4</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-next">Volgend dossier →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox om tekeningen op 100% / 200% in te zoomen -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vergrote tekeningweergave" hidden>
+    <div class="lightbox-topbar">
+      <div class="lightbox-meta">
+        <span class="mono-badge" id="lightbox-code"></span>
+        <span class="lightbox-title" id="lightbox-title"></span>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="btn btn-secondary btn-sm" id="lightbox-zoom-toggle">Inzoomen (180%)</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="lightbox-open-pdf">Originele PDF ↗</a>
+        <button type="button" class="modal-close" id="lightbox-close" aria-label="Sluit volledig scherm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="lightbox-canvas" id="lightbox-canvas">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
