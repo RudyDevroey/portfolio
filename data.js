@@ -35,6 +35,7 @@ const PORTFOLIO_DATA = {
     languages: [
       { name: "Nederlands", level: "Moedertaal" },
       { name: "Engels", level: "Technisch & zakelijk" }
+      { name: "Frans", level: "Technisch & zakelijk" }
     ]
   },
 
@@ -79,14 +80,14 @@ const PORTFOLIO_DATA = {
       primaryPdf: "docs/parkeergarage/2627_BKT_BIMBetonconstructies_PARKEERGARAGE_Devroey_Rudy.pdf",
       primaryPdfLabel: "Open volledig ontwerpdossier (14 bladen PDF)",
       summary:
-        "Volledig 3D BIM-ontwerpdossier van een split-level betonnen parkeergarage (30 × 55 m, hoogte 15,40 m) inclusief automatische hoeveelhedenstaten, 4 gevels, 2 snedes, 3D-zichten en buitenrender.",
+        "Volledig 3D BIM-ontwerpdossier van een split-level betonnen parkeergarage (30 × 55 m, hoogte 15,40 m) inclusief automatische meetstaten, 4 gevels, 2 snedes, 3D-zichten en buitenrender.",
       tags: ["Revit", "Betonconstructie", "Split-level", "Meetstaten", "3D Render"],
       assignment:
         "Ontwerpen, 3D-modelleren en volledig documenteren van een meerlaagse betonnen parkeergarage op stramien (A–C / 1–6) met halfverdiepte split-level parkeerlagen en hellingbanen van 14%.",
       technicalDetails:
         "Het volledige betonskelet is parametrisch gemodelleerd in Revit met verdiepingshoogtes van 2,80 m (1,40 m halve verspringing tussen L00 en L11). Uit het model zijn rechtstreeks de meetstaten (blad D01), grondplannen, vier gevels, lengte- en dwarssnede, 3D-isometrieën en een fotorealistische inpassingsrender gegenereerd.",
       highlights: [
-        "Volledige BIM-hoeveelhedenstaat (blad D01): 1.486,03 m³ vloeren (150 mm), 18 betonkolommen (300 × 300 mm) en 597,21 m³ betonbalken (200 × 400 mm en 300 × 600 mm).",
+        "Volledige BIM-meetstaat (blad D01): 1.486,03 m³ vloeren (150 mm), 18 betonkolommen (300 × 300 mm) en 597,21 m³ betonbalken (200 × 400 mm en 300 × 600 mm).",
         "Gestructureerde 14-bladige plannenset (SH1, D01, L00/L01/L04/L11, G01–G04, S01–S02, 3D01, 3DR) met consistente titelblokken en plannenlijst.",
         "Fotorealistische buitenrender met nauwkeurige omgevingsinpassing op Campus Schoonmeersen."
       ],
