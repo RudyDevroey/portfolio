@@ -21,7 +21,7 @@ const PORTFOLIO_DATA = {
     },
     headline: "Bouwkundig tekenwerk, BIM-modellen & technische plannen.",
     subheadline:
-      "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage met hoeveelhedenstaten en render in Revit tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
+      "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage met meetstaten en render in Revit tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
     heroImage: "previews/parkeergarage-render.jpg",
     heroImageAlt: "Fotorealistische 3D-render van een betonnen parkeergarage op HOGENT Campus Schoonmeersen",
     heroCaption: "FIG. 01 — BIM BETONCONSTRUCTIES · PARKEERGARAGE HOGENT",
