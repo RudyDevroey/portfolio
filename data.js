@@ -457,7 +457,7 @@ const PORTFOLIO_DATA = {
     address: "", // Bewust leeggelaten voor privacy online
     location: "Hoeilaart · Regio Brussel & Vlaams-Brabant",
     availabilityNote: "Op zoek naar een leerrijke stageplaats of kennismaking in de regio Brussel & Vlaams-Brabant.",
-    linkedin: "",                        // <-- Plak hier eventueel je LinkedIn-URL (bijv. "https://www.linkedin.com/in/...")
+    linkedin: "https://www.linkedin.com/in/rudy-devroey/",
     portfolioNote: "Alle originele PDF-plannen kunnen rechtstreeks in dit portfolio worden bekeken of gedownload."
   }
 };
