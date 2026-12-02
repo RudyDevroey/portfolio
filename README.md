@@ -15,17 +15,12 @@ portfolio-rudy-devroey/
 │   ├── zwalm-normenboek/
 │   ├── detailtekenen/
 │   └── brandweerplan/
-├── previews/           # afbeeldingen gerenderd uit de PDF-plannen
+├── previews/           # Afbeeldingen gerenderd uit de PDF-plannen
 └── README.md           # Deze handleiding
 ```
-
-
-
 
 ## Extra projecten toevoegen
 
 1. Plaats je nieuwe PDF's of renders in een nieuwe submap onder `docs/`.
 2. Zet een voorbeeldafbeelding (JPG/PNG) in `previews/`.
 3. Kopieer een projectblok in `data.js` onder `projects` en vul titel, schaal, beschrijving, `gallery` en `documents` in.
-
-

@@ -21,7 +21,7 @@ const PORTFOLIO_DATA = {
     },
     headline: "Bouwkundig tekenwerk, BIM-modellen & technische plannen.",
     subheadline:
-      "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage met meetstaten en render in Revit tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
+      "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage met meetstaten en render in Revit en een 12-bladig BIM-MEP techniekendossier tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
     heroImage: "previews/parkeergarage-render.jpg",
     heroImageAlt: "Fotorealistische 3D-render van een betonnen parkeergarage op HOGENT Campus Schoonmeersen",
     heroCaption: "FIG. 01 — BIM BETONCONSTRUCTIES · PARKEERGARAGE HOGENT",
@@ -42,14 +42,14 @@ const PORTFOLIO_DATA = {
 
   metrics: [
     {
-      value: "4",
+      value: "5",
       label: "Uitgewerkte dossiers",
-      detail: "BIM, Normenboek, Detail & Brand"
+      detail: "BIM, MEP, Normenboek, Detail & Brand"
     },
     {
-      value: "32",
+      value: "44",
       label: "Tekeningen & renders",
-      detail: "Grondplannen, snedes, gevels & 3D"
+      detail: "Grondplannen, technieken, snedes & 3D"
     },
     {
       value: "1/10 – 1/250",
@@ -378,6 +378,117 @@ const PORTFOLIO_DATA = {
           path: "docs/brandweerplan/BA_DEVROEY_IB_N_01_DRAAICIRKELS_BRANDWEER.pdf"
         }
       ]
+    },
+    {
+      id: "dos-05",
+      code: "DOS-05",
+      title: "BIM-MEP Technieken — Woning M",
+      category: "BIM & MEP",
+      year: "2026",
+      dateLabel: "Oktober 2026",
+      course: "HOGENT Bouwkundig Tekenen — BIM-MEP",
+      location: "Eengezinswoning (Gelijkvloers, Verdieping & Zolder)",
+      scale: "Schaal 1/50 · 12 technische bladen",
+      software: "BIM-MEP · Verwarming, Ventilatie & AREI",
+      coverImage: "previews/mep-verwarming-bg.png",
+      coverAlt: "Technisch legplan vloerverwarming begane grond Woning M met 5 genummerde kringen op schaal 1/50",
+      coverType: "drawing",
+      primaryPdf: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+      primaryPdfLabel: "Open volledig BIM-MEP dossier (12 bladen PDF)",
+      summary:
+        "Volledig 12-bladig techniekendossier voor een eengezinswoning met vloerverwarming, radiatoren + isometrisch schema, ventilatie systeem D (debieten & kanaallengtes) en complete elektriciteitsplannen inclusief AREI 1-draadsschema.",
+      tags: ["BIM-MEP", "Vloerverwarming", "Ventilatie D", "Elektriciteit AREI", "1-Draadsschema"],
+      assignment:
+        "Alle gebouwtechnieken (verwarming, ventilatie en elektriciteit) van een volledige woning over drie bouwlagen (gelijkvloers, eerste verdieping en zolder) overzichtelijk, genormeerd en uitvoeringsklaar uittekenen.",
+      technicalDetails:
+        "Het dossier bundelt drie technische disciplines op schaal 1/50 en schema's: verwarming (5 vloerverwarmingskringen Ø18 mm op gelijkvloers met exacte luslengtes, radiatoren Ø22/Ø15 mm op de verdieping en een isometrisch leidingschema vanaf de CV-ketel), ventilatie systeem D met plafondventielen, debieten (29–50 m³/h), kanaallengtes Ø92 mm en dakdoorvoeren Ø180 mm, en een volledig AREI-elektriciteitsdossier (situatieschema's met badkamer Volume 2, 1-draadsschema met Δ300 mA / Δ30 mA en stuklijst).",
+      highlights: [
+        "Verwarming: 5 berekende vloerverwarmingskringen op gelijkvloers (26,1 m t/m 119,95 m), radiatoren op verdieping en een helder isometrisch schema.",
+        "Ventilatie systeem D: 13 ingetekende aan- en afvoerventielen met exacte debieten (29–50 m³/h), maatvoering, kanaallengtes en zolderunit met Ø180 mm dakdoorvoeren.",
+        "Elektriciteit conform AREI: situatieschema's per verdieping (incl. badkamer Volume 2), volledig 1-draadsschema (kringen A t/m U, XVB 4×10 mm², Δ300 mA / Δ30 mA) en componentenoverzicht."
+      ],
+      gallery: [
+        {
+          code: "VERW. BG",
+          title: "Verwarming Begane Grond — Vloerverwarming 5 kringen (1/50)",
+          image: "previews/mep-verwarming-bg.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "VERW. V1",
+          title: "Verwarming 1e Verdieping — Radiatoren & leidingen (1/50)",
+          image: "previews/mep-verwarming-v1.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "ISO VERW.",
+          title: "Verwarming Isometrisch leidingschema (Ø22 / Ø15 mm)",
+          image: "previews/mep-verwarming-iso.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "VENT. BG",
+          title: "Ventilatie Begane Grond — Ventielen, debieten & lengtes (1/50)",
+          image: "previews/mep-ventilatie-bg.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "VENT. V1",
+          title: "Ventilatie 1e Verdieping — Aan- en afvoerkanalen Ø92 mm (1/50)",
+          image: "previews/mep-ventilatie-v1.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "VENT. ZOLD.",
+          title: "Ventilatie Zolder — Luchtverdeeldozen & dakdoorvoeren Ø180 mm",
+          image: "previews/mep-ventilatie-zolder.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "ELEK. BG",
+          title: "Elektriciteit Begane Grond — Situatieschema kringen A–U (1/50)",
+          image: "previews/mep-elektriciteit-bg.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "1-DRAAD",
+          title: "Elektriciteit 1-draadsschema (AREI · kringen A t/m U)",
+          image: "previews/mep-eendraadsschema.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        },
+        {
+          code: "LEGENDE",
+          title: "Woning M Legende & Componentenoverzicht elektriciteit",
+          image: "previews/mep-legende.png",
+          type: "drawing",
+          file: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf",
+          fileLabel: "Open 12-bladige MEP PDF"
+        }
+      ],
+      documents: [
+        {
+          code: "PDF · 12 BLADEN",
+          name: "Volledig BIM-MEP Techniekendossier Woning M (Verwarming, Ventilatie & Elektriciteit)",
+          scale: "1/50",
+          path: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf"
+        }
+      ]
     }
   ],
 
@@ -427,11 +538,11 @@ const PORTFOLIO_DATA = {
     },
     {
       group: "Type Tekeningen",
-      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Bouwknopendetails (1/10)", "Inplantingen & Terreinprofielen"]
+      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Bouwknopendetails (1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
     },
     {
       group: "Normen & Regelgeving",
-      items: ["Vlaams Normenboek Omgevingsvergunning", "Normenboek Brand (R11 / R15)", "Gescheiden riolering (DWA / RWA)", "EPB- & Bouwfysische detaillering"]
+      items: ["Vlaams Normenboek Omgevingsvergunning", "Normenboek Brand (R11 / R15)", "AREI (1-draads- & situatieschema's)", "Gescheiden riolering (DWA / RWA)", "EPB- & Bouwfysische detaillering"]
     }
   ],
 
@@ -441,9 +552,10 @@ const PORTFOLIO_DATA = {
       title: "Graduaat Bouwkundig Tekenaar BIM",
       institution: "HOGENT — Campus Schoonmeersen, Gent",
       summary:
-        "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering, bouwtechniek en regelgeving.",
+        "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering, gebouwtechnieken (MEP), bouwtechniek en regelgeving.",
       highlights: [
         "BIM Betonconstructies in Autodesk Revit (volledig ontwerpdossier, schedules en 3D-render).",
+        "BIM-MEP gebouwtechnieken: vloerverwarming, radiatoren + isometrie, ventilatie systeem D en AREI-elektriciteit (12 bladen).",
         "Architectuurtekenen in AutoCAD volgens het Vlaams Normenboek (15-delig omgevingsvergunningsdossier).",
         "Technisch detailtekenen op schaal 1/10 en brandweerplannen volgens Normenboek Brand."
       ]
