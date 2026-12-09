@@ -21,7 +21,7 @@ const PORTFOLIO_DATA = {
     },
     headline: "Bouwkundig tekenwerk, BIM-modellen & technische plannen.",
     subheadline:
-      "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage met meetstaten en render in Revit en een 12-bladig BIM-MEP techniekendossier tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
+      "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage in Revit, staalconstructies in Tekla Structures en een 12-bladig BIM-MEP techniekendossier tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
     heroImage: "previews/parkeergarage-render.jpg",
     heroImageAlt: "Fotorealistische 3D-render van een betonnen parkeergarage op HOGENT Campus Schoonmeersen",
     heroCaption: "FIG. 01 — BIM BETONCONSTRUCTIES · PARKEERGARAGE HOGENT",
@@ -42,19 +42,19 @@ const PORTFOLIO_DATA = {
 
   metrics: [
     {
-      value: "5",
+      value: "6",
       label: "Uitgewerkte dossiers",
-      detail: "BIM, MEP, Normenboek, Detail & Brand"
+      detail: "BIM, Staal, MEP, Normenboek & Detail"
     },
     {
-      value: "44",
+      value: "47",
       label: "Tekeningen & renders",
-      detail: "Grondplannen, technieken, snedes & 3D"
+      detail: "Grondplannen, staal, technieken & 3D"
     },
     {
-      value: "1/10 – 1/250",
+      value: "1/5 – 1/250",
       label: "Tekenschalen",
-      detail: "Bouwknoop tot inplantingsplan"
+      detail: "Staaldetail tot inplantingsplan"
     },
     {
       value: "HOGENT",
@@ -489,6 +489,81 @@ const PORTFOLIO_DATA = {
           path: "docs/BIM-MEP/BIM-MEP_Woning_M_Rudy_Devroey.pdf"
         }
       ]
+    },
+    {
+      id: "dos-06",
+      code: "DOS-06",
+      title: "BIM Staalconstructies — Industriële Loods (Tekla)",
+      category: "Staalbouw · Tekla",
+      year: "2026",
+      dateLabel: "December 2026",
+      course: "HOGENT BIM-Staalconstructies (Opdracht 2)",
+      location: "HOGENT, Gent",
+      scale: "Schaal 1/5, 1/10 & 1/50 · 3 PDF-bladen (A0 / A2)",
+      software: "Tekla Structures · NEN-EN 1090-2",
+      coverImage: "previews/tekla-3d-loods.png",
+      coverAlt: "3D-overzichtstekening in Tekla Structures van een stalen industriële loods op funderingsvoeten",
+      coverType: "drawing",
+      primaryPdf: "docs/tekla-staalconstructie/Overzicht 3 - 3D zicht loods.pdf",
+      primaryPdfLabel: "Open 3D-overzicht loods (PDF)",
+      summary:
+        "Volledig 3D-staalmodel en productiedocumentatie van een industriële loods in Tekla Structures: 3D-overzichtstekening (A0), verbindingsdetails (1/5 & 1/10) en een uitvoeringsklare werkplaatstekening van dakligger L2 (IPE300) met merkenposlijst.",
+      tags: ["Tekla Structures", "Staalbouw", "Werkplaatstekening", "IPE300 · S235JR", "NEN-EN 1090-2"],
+      assignment:
+        "Modelleren van een volledige stalen hal op betonnen funderingsvoeten in Tekla Structures en het genereren van duidelijke overzichts-, detail- en merktekeningen conform NEN-EN 1090-2 en lasnorm NEN-EN-ISO 2553.",
+      technicalDetails:
+        "Het staalskelet bestaat uit tweebeukige/verhoogde portaalspanten met dakgordingen, gevelregels, voutes en voetplaten op betonpoeren. Vanuit het 3D-model zijn een A0 3D-overzicht (1:50), drie kritische knoopdetails (nokverbinding 1:10, voetplaat as 1 en kolom-liggeraansluiting as A op 1:5) en een volledige A2-werkplaatstekening van merk L2 (IPE300 S235JR, 8.472 mm, 391,7 kg per merk, 14 stuks) met 10×Ø18 boutgaten, schotjes/ribben en automatische merkenposlijst gegenereerd.",
+      highlights: [
+        "3D-overzichtstekening G [3] (A0, 1:50): volledige hoofd- en secundaire draagconstructie met spanten, gordingen, gevelregels en funderingspoeren.",
+        "Detailzichten G [5] (A0, 1:5 & 1:10): gedetailleerde nokknoop met voute, kolomvoetplaat op fundering en geboute kolom-liggerverbinding.",
+        "Werkplaatstekening A [L2] (A2, 1:10): complete merktekening dakligger IPE300 (S235JR, 8.472 mm, 391,7 kg, aantal 14) met voor-, boven- en onderaanzicht, doorsnede A-A (10×Ø18) en merkenposlijst (P5–P11, Pr5)."
+      ],
+      gallery: [
+        {
+          code: "G [3] · 3D",
+          title: "Overzicht 3 — 3D zicht stalen loods (A0, schaal 1:50)",
+          image: "previews/tekla-3d-loods.png",
+          type: "drawing",
+          file: "docs/tekla-staalconstructie/Overzicht 3 - 3D zicht loods.pdf",
+          fileLabel: "Open 3D-overzicht PDF"
+        },
+        {
+          code: "G [5] · DETAILS",
+          title: "Overzicht 5 — Staalverbindingen & detailzichten (1:5 & 1:10)",
+          image: "previews/tekla-detailzichten.png",
+          type: "drawing",
+          file: "docs/tekla-staalconstructie/Overzicht 5 - Detailzichten.pdf",
+          fileLabel: "Open Detailzichten PDF"
+        },
+        {
+          code: "A [L2] · LIGGER",
+          title: "Werkplaatstekening Ligger L2 — IPE300 (A2, 1:10) + Merkenposlijst",
+          image: "previews/tekla-werkplaatstekening-ligger.png",
+          type: "drawing",
+          file: "docs/tekla-staalconstructie/werkplaatstekening- LIGGER.pdf",
+          fileLabel: "Open Werkplaatstekening PDF"
+        }
+      ],
+      documents: [
+        {
+          code: "G [3] · A0",
+          name: "Overzicht 3 — 3D zicht stalen loods (Tekla Structures)",
+          scale: "1/50",
+          path: "docs/tekla-staalconstructie/Overzicht 3 - 3D zicht loods.pdf"
+        },
+        {
+          code: "G [5] · A0",
+          name: "Overzicht 5 — Verbindingsdetails (nok, voetplaat & kolom-ligger)",
+          scale: "1/5 & 1/10",
+          path: "docs/tekla-staalconstructie/Overzicht 5 - Detailzichten.pdf"
+        },
+        {
+          code: "A [L2] · A2",
+          name: "Werkplaatstekening Dakligger L2 (IPE300 · S235JR) + Merkenposlijst",
+          scale: "1/10",
+          path: "docs/tekla-staalconstructie/werkplaatstekening- LIGGER.pdf"
+        }
+      ]
     }
   ],
 
@@ -497,11 +572,11 @@ const PORTFOLIO_DATA = {
       code: "01",
       title: "BIM-Modellering & 3D-Visualisatie",
       description:
-        "Opbouwen van gestructureerde 3D-modellen in Autodesk Revit waaruit zowel technische plannensets, meetstaten als overtuigende renders voortkomen.",
+        "Opbouwen van gestructureerde 3D-modellen in Autodesk Revit en Tekla Structures waaruit zowel technische plannensets, werkplaatstekeningen, meetstaten als overtuigende renders voortkomen.",
       points: [
-        "3D-constructiemodellen (betonkolommen, balken, vloeren & hellingen)",
-        "Geautomatiseerde meetstaten en materiaallijsten (Schedules)",
-        "Consistente plannensets met grondplannen, snedes, gevels en 3D-zichten",
+        "3D-constructiemodellen (beton- en staalconstructies, verbindingen & vloeren)",
+        "Geautomatiseerde meetstaten, schedules en merkenposlijsten",
+        "Consistente plannensets met overzichts-, merk-, detail- en 3D-tekeningen",
         "Fotorealistische renders met omgevingsinpassing"
       ]
     },
@@ -538,11 +613,11 @@ const PORTFOLIO_DATA = {
     },
     {
       group: "Type Tekeningen",
-      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Bouwknopendetails (1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
+      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Werkplaatstekeningen & Merkenposlijsten", "Bouwknopen- & Staaldetails (1/5 – 1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
     },
     {
       group: "Normen & Regelgeving",
-      items: ["Vlaams Normenboek Omgevingsvergunning", "Normenboek Brand (R11 / R15)", "AREI (1-draads- & situatieschema's)", "Gescheiden riolering (DWA / RWA)", "EPB- & Bouwfysische detaillering"]
+      items: ["Vlaams Normenboek Omgevingsvergunning", "Normenboek Brand (R11 / R15)", "NEN-EN 1090-2 & ISO 2553 (Staal)", "AREI (1-draads- & situatieschema's)", "Gescheiden riolering (DWA / RWA)", "EPB- & Bouwfysische detaillering"]
     }
   ],
 
@@ -552,9 +627,10 @@ const PORTFOLIO_DATA = {
       title: "Graduaat Bouwkundig Tekenaar BIM",
       institution: "HOGENT — Campus Schoonmeersen, Gent",
       summary:
-        "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering, gebouwtechnieken (MEP), bouwtechniek en regelgeving.",
+        "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering (beton & staal), gebouwtechnieken (MEP), bouwtechniek en regelgeving.",
       highlights: [
         "BIM Betonconstructies in Autodesk Revit (volledig ontwerpdossier, schedules en 3D-render).",
+        "BIM Staalconstructies in Tekla Structures (3D-staalloods, verbindingsdetails 1/5 en werkplaatstekening IPE300 met merkenposlijst).",
         "BIM-MEP gebouwtechnieken: vloerverwarming, radiatoren + isometrie, ventilatie systeem D en AREI-elektriciteit (12 bladen).",
         "Architectuurtekenen in AutoCAD volgens het Vlaams Normenboek (15-delig omgevingsvergunningsdossier).",
         "Technisch detailtekenen op schaal 1/10 en brandweerplannen volgens Normenboek Brand."
