@@ -507,16 +507,16 @@ const PORTFOLIO_DATA = {
       primaryPdf: "docs/tekla-staalconstructie/Overzicht 3 - 3D zicht loods.pdf",
       primaryPdfLabel: "Open 3D-overzicht loods (PDF)",
       summary:
-        "Volledig 3D-staalmodel en productiedocumentatie van een industriële loods in Tekla Structures: 3D-overzichtstekening (A0), verbindingsdetails (1/5 & 1/10) en een uitvoeringsklare werkplaatstekening van dakligger L2 (IPE300) met merkenposlijst.",
+        "Volledig 3D-staalmodel en productiedocumentatie van een industriële loods in Tekla Structures: 3D-overzichtstekening (A0), verbindingsdetails (1/5 & 1/10) en een uitvoeringsklare werkplaatstekening van dakligger L2 (IPE300).",
       tags: ["Tekla Structures", "Staalbouw", "Werkplaatstekening", "IPE300 · S235JR", "NEN-EN 1090-2"],
       assignment:
         "Modelleren van een volledige stalen hal op betonnen funderingsvoeten in Tekla Structures en het genereren van duidelijke overzichts-, detail- en merktekeningen conform NEN-EN 1090-2 en lasnorm NEN-EN-ISO 2553.",
       technicalDetails:
-        "Het staalskelet bestaat uit tweebeukige/verhoogde portaalspanten met dakgordingen, gevelregels, voutes en voetplaten op betonpoeren. Vanuit het 3D-model zijn een A0 3D-overzicht (1:50), drie kritische knoopdetails (nokverbinding 1:10, voetplaat as 1 en kolom-liggeraansluiting as A op 1:5) en een volledige A2-werkplaatstekening van merk L2 (IPE300 S235JR, 8.472 mm, 391,7 kg per merk, 14 stuks) met 10×Ø18 boutgaten, schotjes/ribben en automatische merkenposlijst gegenereerd.",
+        "Het staalskelet bestaat uit tweebeukige/verhoogde portaalspanten met dakgordingen, gevelregels, voutes en voetplaten op betonpoeren. Vanuit het 3D-model zijn een A0 3D-overzicht (1:50), drie kritische knoopdetails (nokverbinding 1:10, voetplaat as 1 en kolom-liggeraansluiting as A op 1:5) en een volledige A2-werkplaatstekening van merk L2 (IPE300 S235JR, 8.472 mm, 391,7 kg per merk, 14 stuks) met 10×Ø18 boutgaten en schotjes/ribben gegenereerd.",
       highlights: [
         "3D-overzichtstekening G [3] (A0, 1:50): volledige hoofd- en secundaire draagconstructie met spanten, gordingen, gevelregels en funderingspoeren.",
         "Detailzichten G [5] (A0, 1:5 & 1:10): gedetailleerde nokknoop met voute, kolomvoetplaat op fundering en geboute kolom-liggerverbinding.",
-        "Werkplaatstekening A [L2] (A2, 1:10): complete merktekening dakligger IPE300 (S235JR, 8.472 mm, 391,7 kg, aantal 14) met voor-, boven- en onderaanzicht, doorsnede A-A (10×Ø18) en merkenposlijst (P5–P11, Pr5)."
+        "Werkplaatstekening A [L2] (A2, 1:10): complete merktekening dakligger IPE300 (S235JR, 8.472 mm, 391,7 kg, aantal 14) met voor-, boven- en onderaanzicht en doorsnede A-A (10×Ø18)."
       ],
       gallery: [
         {
@@ -537,7 +537,7 @@ const PORTFOLIO_DATA = {
         },
         {
           code: "A [L2] · LIGGER",
-          title: "Werkplaatstekening Ligger L2 — IPE300 (A2, 1:10) + Merkenposlijst",
+          title: "Werkplaatstekening Ligger L2 — IPE300 (A2, 1:10)",
           image: "previews/tekla-werkplaatstekening-ligger.png",
           type: "drawing",
           file: "docs/tekla-staalconstructie/werkplaatstekening- LIGGER.pdf",
@@ -559,7 +559,7 @@ const PORTFOLIO_DATA = {
         },
         {
           code: "A [L2] · A2",
-          name: "Werkplaatstekening Dakligger L2 (IPE300 · S235JR) + Merkenposlijst",
+          name: "Werkplaatstekening Dakligger L2 (IPE300 · S235JR)",
           scale: "1/10",
           path: "docs/tekla-staalconstructie/werkplaatstekening- LIGGER.pdf"
         }
@@ -575,7 +575,7 @@ const PORTFOLIO_DATA = {
         "Opbouwen van gestructureerde 3D-modellen in Autodesk Revit en Tekla Structures waaruit zowel technische plannensets, werkplaatstekeningen, meetstaten als overtuigende renders voortkomen.",
       points: [
         "3D-constructiemodellen (beton- en staalconstructies, verbindingen & vloeren)",
-        "Geautomatiseerde meetstaten, schedules en merkenposlijsten",
+        "Geautomatiseerde meetstaten en schedules",
         "Consistente plannensets met overzichts-, merk-, detail- en 3D-tekeningen",
         "Fotorealistische renders met omgevingsinpassing"
       ]
@@ -613,7 +613,7 @@ const PORTFOLIO_DATA = {
     },
     {
       group: "Type Tekeningen",
-      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Werkplaatstekeningen & Merkenposlijsten", "Bouwknopen- & Staaldetails (1/5 – 1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
+      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Werkplaatstekeningen (Staal)", "Bouwknopen- & Staaldetails (1/5 – 1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
     },
     {
       group: "Normen & Regelgeving",
@@ -630,7 +630,7 @@ const PORTFOLIO_DATA = {
         "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering (beton & staal), gebouwtechnieken (MEP), bouwtechniek en regelgeving.",
       highlights: [
         "BIM Betonconstructies in Autodesk Revit (volledig ontwerpdossier, schedules en 3D-render).",
-        "BIM Staalconstructies in Tekla Structures (3D-staalloods, verbindingsdetails 1/5 en werkplaatstekening IPE300 met merkenposlijst).",
+        "BIM Staalconstructies in Tekla Structures (3D-staalloods, verbindingsdetails 1/5 en werkplaatstekening IPE300).",
         "BIM-MEP gebouwtechnieken: vloerverwarming, radiatoren + isometrie, ventilatie systeem D en AREI-elektriciteit (12 bladen).",
         "Architectuurtekenen in AutoCAD volgens het Vlaams Normenboek (15-delig omgevingsvergunningsdossier).",
         "Technisch detailtekenen op schaal 1/10 en brandweerplannen volgens Normenboek Brand."
