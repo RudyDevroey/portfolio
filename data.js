@@ -29,7 +29,7 @@ const PORTFOLIO_DATA = {
     aboutTitle: "Nauwkeurig tekenen volgens norm, van 3D-model tot uitvoeringsdetail",
     aboutParagraphs: [
       "Tijdens mijn opleiding Graduaat Bouwkundig Tekenaar BIM aan HOGENT (2025–2027) werk ik aan concrete ontwerpdossiers die nauw aansluiten op de bouwpraktijk. Elk plan wordt opgebouwd met aandacht voor leesbaarheid, correcte maatvoering, materiaalarceringen en actuele regelgeving.",
-      "Mijn focus ligt op zowel digitaal 3D-modelleren en documenteren in Autodesk Revit (inclusief meetstaten, snedes, gevels en 3D-renders) als het nauwkeurig uitwerken van 2D-vergunningsdossiers in AutoCAD volgens het Vlaams Normenboek en technische bouwknopen op schaal 1/10. Daarnaast bouw ik ervaring op met Tekla Structures, Civil 3D, SketchUp, Autodesk Forma en MS Project.",
+      "Mijn focus ligt op zowel digitaal 3D-modelleren en documenteren in Autodesk Revit (inclusief meetstaten, snedes, gevels en 3D-renders) als het nauwkeurig uitwerken van 2D-vergunningsdossiers in AutoCAD volgens het Vlaams Normenboek en technische bouwknopen op schaal 1/10. Daarnaast bouw ik ervaring op met Tekla Structures, Civil 3D, SketchUp, QGIS, Autodesk Forma en MS Project.",
       "Met een jarenlange voorgaande loopbaan waarin verantwoordelijkheidszin, stiptheid en praktisch probleemoplossend werken centraal stonden, combineer ik technische leergierigheid met werkmaturiteit. Vanaf 15 maart 2027 start ik mijn stage als bouwkundig tekenaar en BIM-modelleur bij Brussels Airport, waar ik mijn kennis in 3D-modellering, gebouwtechnieken en tekennormen verder in de praktijk breng."
     ],
     languages: [
@@ -609,7 +609,7 @@ const PORTFOLIO_DATA = {
   techStack: [
     {
       group: "Software & Modellering",
-      items: ["AutoCAD", "Autodesk Revit", "Tekla Structures", "Civil 3D", "SketchUp", "Autodesk Forma", "MS Project", "3D Rendering & Meetstaten"]
+      items: ["AutoCAD", "Autodesk Revit", "Tekla Structures", "Civil 3D", "SketchUp", "QGIS", "Autodesk Forma", "MS Project", "3D Rendering & Meetstaten"]
     },
     {
       group: "Type Tekeningen",
