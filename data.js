@@ -17,7 +17,7 @@ const PORTFOLIO_DATA = {
     location: "Hoeilaart · Regio Brussel & Vlaams-Brabant",
     availability: {
       active: true,
-      label: "Beschikbaar voor stage & kennismaking"
+      label: "Stage Bouwkundig Tekenen & BIM · Brussels Airport (vanaf 15 mrt 2027)"
     },
     headline: "Bouwkundig tekenwerk, BIM-modellen & technische plannen.",
     subheadline:
@@ -30,7 +30,7 @@ const PORTFOLIO_DATA = {
     aboutParagraphs: [
       "Tijdens mijn opleiding Graduaat Bouwkundig Tekenaar BIM aan HOGENT (2025–2027) werk ik aan concrete ontwerpdossiers die nauw aansluiten op de bouwpraktijk. Elk plan wordt opgebouwd met aandacht voor leesbaarheid, correcte maatvoering, materiaalarceringen en actuele regelgeving.",
       "Mijn focus ligt op zowel digitaal 3D-modelleren en documenteren in Autodesk Revit (inclusief meetstaten, snedes, gevels en 3D-renders) als het nauwkeurig uitwerken van 2D-vergunningsdossiers in AutoCAD volgens het Vlaams Normenboek en technische bouwknopen op schaal 1/10. Daarnaast bouw ik ervaring op met Tekla Structures, Civil 3D, SketchUp, Autodesk Forma en MS Project.",
-      "Met een jarenlange voorgaande loopbaan waarin verantwoordelijkheidszin, stiptheid en praktisch probleemoplossend werken centraal stonden, combineer ik technische leergierigheid met werkmaturiteit. Ik kijk ernaar uit om mijn teken- en BIM-vaardigheden verder in te zetten tijdens een stage of eerste juniorfunctie in regio Brussel of Vlaams-Brabant."
+      "Met een jarenlange voorgaande loopbaan waarin verantwoordelijkheidszin, stiptheid en praktisch probleemoplossend werken centraal stonden, combineer ik technische leergierigheid met werkmaturiteit. Vanaf 15 maart 2027 start ik mijn stage als bouwkundig tekenaar en BIM-modelleur bij Brussels Airport, waar ik mijn kennis in 3D-modellering, gebouwtechnieken en tekennormen verder in de praktijk breng."
     ],
     languages: [
       { name: "Nederlands", level: "Moedertaal" },
@@ -646,7 +646,7 @@ const PORTFOLIO_DATA = {
     phone: "+32 487 32 41 19",
     address: "", // Bewust leeggelaten voor privacy online
     location: "Hoeilaart · Regio Brussel & Vlaams-Brabant",
-    availabilityNote: "Op zoek naar een leerrijke stageplaats of kennismaking in de regio Brussel & Vlaams-Brabant.",
+    availabilityNote: "Vanaf 15 maart 2027 start ik mijn stage bij Brussels Airport. Steeds welkom voor vragen over mijn tekenwerk of een vakinhoudelijke kennismaking.",
     linkedin: "https://www.linkedin.com/in/rudy-devroey/",
     portfolioNote: "Alle originele PDF-plannen kunnen rechtstreeks in dit portfolio worden bekeken of gedownload."
   }
