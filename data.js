@@ -19,7 +19,7 @@ const PORTFOLIO_DATA = {
       active: true,
       label: "Stage Bouwkundig Tekenen & BIM · Brussels Airport (vanaf 15 mrt 2027)"
     },
-    headline: "Bouwkundig tekenwerk, BIM-modellen & Detailplannen.",
+    headline: "Bouwkundig tekenwerk, BIM-modellen & detailplannen.",
     subheadline:
       "Student Bouwkundig Tekenen aan HOGENT. In dit portfolio bundel ik mijn uitgewerkte studieprojecten: van een 3D BIM-parkeergarage in Revit, staalconstructies in Tekla Structures en een 12-bladig BIM-MEP techniekendossier tot een volledig 15-delig vergunningsdossier volgens het Vlaams Normenboek, bouwknopendetails (1/10) en brandweerplannen.",
     heroImage: "previews/parkeergarage-render.jpg",
