@@ -42,14 +42,14 @@ const PORTFOLIO_DATA = {
 
   metrics: [
     {
-      value: "6",
+      value: "7",
       label: "Uitgewerkte dossiers",
-      detail: "BIM, Staal, MEP, Normenboek & Detail"
+      detail: "BIM, Staal, Stabiliteit, MEP & Norm"
     },
     {
-      value: "47",
+      value: "51",
       label: "Tekeningen & renders",
-      detail: "Grondplannen, staal, technieken & 3D"
+      detail: "Staal, beton, wapening, MEP & 3D"
     },
     {
       value: "1/5 – 1/250",
@@ -564,6 +564,95 @@ const PORTFOLIO_DATA = {
           path: "docs/tekla-staalconstructie/werkplaatstekening- LIGGER.pdf"
         }
       ]
+    },
+    {
+      id: "dos-07",
+      code: "DOS-07",
+      title: "Stabiliteitsstudie & Stiftenplan — Wapening & Details",
+      category: "BIM & 3D",
+      year: "2026",
+      dateLabel: "2026",
+      course: "BKT BIM Betonconstructies — Stiftenplan",
+      location: "NV L. De Decker · HOGENT",
+      scale: "Schaal 1/20 & 1/50 · 4 PDF-bladen",
+      software: "Autodesk Revit · 3D Wapening",
+      coverImage: "previews/stiftenplan-3d.png",
+      coverAlt: "Kleurgecodeerd 3D-stiftenplan in Autodesk Revit met betonwanden, dragend metselwerk en stalen liggers",
+      coverType: "drawing",
+      primaryPdf: "docs/stiftenplan/Stiftenplan_007_Details_en_Wapeningsborderel.pdf",
+      primaryPdfLabel: "Open blad 007 (Details & wapeningsborderel PDF)",
+      summary:
+        "Kleurgecodeerde 3D-stabiliteitsstudie (stiftenplan) in Autodesk Revit met 3D-wapeningsmodellering van een betonslof onder stalen ligger HEB260 en predallen (5+15 cm), inclusief uitvoeringsdetails (1:20) en automatisch wapeningsborderel.",
+      tags: ["Revit", "Stiftenplan", "Stabiliteit", "Wapeningsborderel", "Betonslof & HEB260"],
+      assignment:
+        "Uitwerken van een overzichtelijk stiftenplan met duidelijke kleurcodering per materiaal (beton, dragend metselwerk en staal) en het in 3D modelleren van de wapeningsdetails met automatische buigstaat in Revit.",
+      technicalDetails:
+        "Het 3D-stabiliteitsmodel toont de volledige draagstructuur over alle bouwlagen (rode betonwanden en -kolommen, groene dragende metselwerkwanden, blauwe stalen profielen en predalvloeren). Op blad 007 zijn de langs- en dwarsdoorsnede (1:20) en aanduidingszichten (1:50) van de betonslof (30 × 60 cm / 14 × 30 cm op peil S01 +280) onder de HEB260 en predallen (5+15 cm) gekoppeld aan een automatisch Revit-wapeningsborderel met buigvormen (51, 00, 21), diameters Ø6/Ø10/Ø12 mm en exacte staaflengtes.",
+      highlights: [
+        "Kleurgecodeerd 3D-stiftenplan in Revit: direct visueel onderscheid tussen gewapend beton (rood), dragend metselwerk (groen), stalen profielen (blauw) en predalvloeren.",
+        "Uitvoeringsdetails (1:20) in langs- en dwarsrichting: betonslof onder HEB260 en predallen (5+15 cm) met 2×Ø10 mm, 2×Ø12 mm (buigvorm 21) en beugels Ø6 mm elke 15 cm.",
+        "Automatisch wapeningsborderel (blad 007): inclusief buigvormschetsen (Shape Image), diameters, beenlengtes (a–e), aantallen en totale staaflengtes."
+      ],
+      gallery: [
+        {
+          code: "3D MODEL",
+          title: "3D-overzicht Stiftenplan — Kleurgecodeerde draagstructuur (Revit)",
+          image: "previews/stiftenplan-3d.png",
+          type: "drawing",
+          file: "docs/stiftenplan/Stiftenplan_3D_Overzicht.pdf",
+          fileLabel: "Open 3D-overzicht PDF"
+        },
+        {
+          code: "BLAD 007",
+          title: "Blad 007 — Details (1:20 / 1:50) & automatisch Wapeningsborderel",
+          image: "previews/stiftenplan-007-wapeningsborderel.png",
+          type: "drawing",
+          file: "docs/stiftenplan/Stiftenplan_007_Details_en_Wapeningsborderel.pdf",
+          fileLabel: "Open Blad 007 PDF"
+        },
+        {
+          code: "DETAIL LANGS",
+          title: "Detail 1 Langsrichting — HEB260, predallen 5+15 cm & betonslof 30×60 cm",
+          image: "previews/stiftenplan-detail-langs.png",
+          type: "drawing",
+          file: "docs/stiftenplan/Stiftenplan_Detail_1_Langsrichting.pdf",
+          fileLabel: "Open Detail Langsrichting PDF"
+        },
+        {
+          code: "DETAIL DWARS",
+          title: "Detail 1 Dwarsrichting — Betonslof 14×30 cm met buigvorm 21 & beugels Ø6/15",
+          image: "previews/stiftenplan-detail-dwars.png",
+          type: "drawing",
+          file: "docs/stiftenplan/Stiftenplan_Detail_1_Dwarsrichting.pdf",
+          fileLabel: "Open Detail Dwarsrichting PDF"
+        }
+      ],
+      documents: [
+        {
+          code: "3D · STIFTEN",
+          name: "3D-overzicht Stiftenplan — Draagstructuur (Revit)",
+          scale: "3D",
+          path: "docs/stiftenplan/Stiftenplan_3D_Overzicht.pdf"
+        },
+        {
+          code: "BLAD 007",
+          name: "Details en Wapeningsborderel (Buigvormen 51, 00 & 21)",
+          scale: "1/20 & 1/50",
+          path: "docs/stiftenplan/Stiftenplan_007_Details_en_Wapeningsborderel.pdf"
+        },
+        {
+          code: "DETAIL 1A",
+          name: "Detail 1 Langsrichting — HEB260 & gewapende betonslof (30×60)",
+          scale: "1/20",
+          path: "docs/stiftenplan/Stiftenplan_Detail_1_Langsrichting.pdf"
+        },
+        {
+          code: "DETAIL 1B",
+          name: "Detail 1 Dwarsrichting — Betonslof (14×30) & wapening",
+          scale: "1/20",
+          path: "docs/stiftenplan/Stiftenplan_Detail_1_Dwarsrichting.pdf"
+        }
+      ]
     }
   ],
 
@@ -613,7 +702,7 @@ const PORTFOLIO_DATA = {
     },
     {
       group: "Type Tekeningen",
-      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Werkplaatstekeningen (Staal)", "Bouwknopen- & Staaldetails (1/5 – 1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
+      items: ["Grondplannen (1/50 – 1/100)", "Snedes & Gevels", "Stiftenplannen & Wapeningsborderels", "Werkplaatstekeningen (Staal)", "Bouwknopen- & Staaldetails (1/5 – 1/10)", "Inplantingen & Terreinprofielen", "MEP-Plannen (HVAC & Elektriciteit)"]
     },
     {
       group: "Normen & Regelgeving",
@@ -629,7 +718,7 @@ const PORTFOLIO_DATA = {
       summary:
         "Praktijkgerichte opleiding tot bouwkundig tekenaar / BIM-modelleur met focus op nauwkeurig technisch tekenen, 3D BIM-modellering (beton & staal), gebouwtechnieken (MEP), bouwtechniek en regelgeving.",
       highlights: [
-        "BIM Betonconstructies in Autodesk Revit (volledig ontwerpdossier, schedules en 3D-render).",
+        "BIM Betonconstructies in Autodesk Revit (volledig parkeergarage-dossier, stiftenplan, 3D-wapeningsdetails & wapeningsborderel).",
         "BIM Staalconstructies in Tekla Structures (3D-staalloods, verbindingsdetails 1/5 en werkplaatstekening IPE300).",
         "BIM-MEP gebouwtechnieken: vloerverwarming, radiatoren + isometrie, ventilatie systeem D en AREI-elektriciteit (12 bladen).",
         "Architectuurtekenen in AutoCAD volgens het Vlaams Normenboek (15-delig omgevingsvergunningsdossier).",
